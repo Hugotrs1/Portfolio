@@ -12,14 +12,12 @@ import { LanguageSwitch } from './language-switch';
 
 export function Header({ nav }: { nav: Dictionary['nav'] }) {
   const [scrolled, setScrolled] = useState(false);
-  const [overHero, setOverHero] = useState(true);
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState<string | undefined>();
 
   useEffect(() => {
     function onScroll() {
       setScrolled(window.scrollY > 24);
-      setOverHero((document.querySelector('#top')?.getBoundingClientRect().bottom ?? 0) > 64);
 
       // Section active : la dernière dont le haut a dépassé le tiers de l'écran.
       const line = window.innerHeight * 0.35;
@@ -44,15 +42,12 @@ export function Header({ nav }: { nav: Dictionary['nav'] }) {
     return () => window.removeEventListener('keydown', onKeyDown);
   }, [open]);
 
-  const dark = overHero && !open;
-  const surface = dark
-    ? `text-paper ${scrolled ? 'bg-ink border-white/10' : 'border-transparent'}`
-    : 'text-ink bg-paper border-line';
-
   return (
     <>
       <header
-        className={`fixed inset-x-0 top-0 z-50 border-b transition-colors duration-200 ${surface}`}
+        className={`fixed inset-x-0 top-0 z-50 border-b transition-colors duration-200 ${
+          scrolled || open ? 'bg-paper border-line' : 'border-transparent'
+        }`}
       >
         <Container className="flex h-16 items-center justify-between">
           <a href="#top" className="text-lg font-medium" onClick={() => setOpen(false)}>
@@ -65,8 +60,8 @@ export function Header({ nav }: { nav: Dictionary['nav'] }) {
                 key={item.href}
                 href={item.href}
                 aria-current={active === item.href ? 'location' : undefined}
-                className={`text-[0.9375rem] underline-offset-8 transition-opacity duration-150 hover:opacity-100 ${
-                  active === item.href ? 'underline decoration-2' : 'opacity-75'
+                className={`hover:text-ink text-[0.9375rem] underline-offset-8 transition-colors duration-150 ${
+                  active === item.href ? 'text-ink underline decoration-2' : 'text-ink-soft'
                 }`}
               >
                 {item.label}
@@ -77,9 +72,7 @@ export function Header({ nav }: { nav: Dictionary['nav'] }) {
               href={person.cvPath}
               target="_blank"
               rel="noreferrer noopener"
-              className={`inline-flex h-9 items-center rounded-lg px-4 text-[0.9375rem] font-medium transition-colors duration-150 ${
-                dark ? 'bg-paper text-ink hover:bg-white' : 'bg-ink text-paper hover:bg-ink-raised'
-              }`}
+              className="bg-ink text-paper hover:bg-ink-raised inline-flex h-9 items-center rounded-lg px-4 text-[0.9375rem] font-medium transition-colors duration-150"
             >
               {nav.cv}
             </a>

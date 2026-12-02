@@ -129,7 +129,7 @@ export function FeaturedProject({ project, text, labels }: FeaturedProjectProps)
                   src={project.webScreen}
                   alt={text.webAlt ?? ''}
                   width={1600}
-                  height={757}
+                  height={956}
                   sizes="(min-width: 1024px) 66vw, 100vw"
                   className="h-auto w-full"
                 />

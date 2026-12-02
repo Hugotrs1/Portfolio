@@ -20,11 +20,11 @@ export function Phone({ src, alt, sizes, priority, className = '', ref }: PhoneP
       <Image
         src={src}
         alt={alt}
-        width={600}
-        height={1237}
+        width={780}
+        height={1688}
         sizes={sizes}
         priority={priority}
-        className="aspect-[600/1237] w-full rounded-[1.375rem] object-cover object-top"
+        className="aspect-[780/1688] w-full rounded-[1.375rem] object-cover object-top"
       />
     </div>
   );

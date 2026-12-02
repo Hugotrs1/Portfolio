@@ -26,10 +26,10 @@ export const fr: Dictionary = {
     switchTitle: 'English version',
   },
   hero: {
-    role: 'Développeur informatique en alternance, Normandie',
-    title: "Je porte le front de GarezVous, l'application de stationnement des collectivités",
+    role: 'Développeur informatique en alternance',
+    portraitAlt: 'Portrait de Hugo Troussel',
     introduction:
-      "J'ai mené sa refonte en Flutter chez Agelid, sur mobile et sur web, et ajouté le stationnement avec et sans compte. J'aime autant soigner une interface que comprendre le métier qui se cache derrière.",
+      "Je travaille sur GarezVous, l'application de stationnement d'Agelid, sur mobile et sur web en Flutter. J'ai mené sa refonte et ajouté le stationnement avec et sans compte. J'aime autant soigner une interface que comprendre le métier qui se cache derrière.",
     highlights: [
       { term: 'Actuellement', detail: 'Alternance chez Agelid' },
       { term: 'Projet phare', detail: 'GarezVous, en production sur iOS, Android et web' },
@@ -38,27 +38,23 @@ export const fr: Dictionary = {
     cta: 'Voir les projets',
   },
   sections: {
-    profile: { label: 'Profil', title: 'De la conception des écrans à la mise en production' },
+    profile: { title: 'Profil' },
     projects: {
-      label: 'Projets',
-      title: 'GarezVous, puis cinq projets de cours et personnels',
+      title: 'Projets',
       intro:
         'Un projet professionnel en production, des projets de formation, et des outils que je me suis codés pour mon usage perso',
     },
     skills: {
-      label: 'Compétences',
-      title: 'Flutter avant tout, Java et SQL autour',
+      title: 'Compétences',
       intro: 'Les technologies utilisées en cours, en projets et en alternance',
     },
     now: {
-      label: 'En ce moment',
-      title: 'IA, Flutter, Java et jeux vidéo',
+      title: 'En ce moment',
       intro: "Ce que j'apprends en ce moment, et ce qui m'occupe en dehors du code",
     },
     github: {
-      label: 'GitHub',
-      title: 'Mes derniers dépôts publics',
-      intro: 'La liste est lue en direct sur GitHub',
+      title: 'GitHub',
+      intro: 'Mes dépôts publics les plus récents, synchronisés automatiquement',
     },
   },
   profile: {
@@ -128,13 +124,13 @@ export const fr: Dictionary = {
           "Ajout du stationnement sans compte, à partir de la seule plaque d'immatriculation",
           "Refonte du design et du code de l'application",
         ],
-        screenTitles: ['Créer un ticket', 'Accueil', 'Abonnements'],
+        screenTitles: ['Accueil sans compte', 'Durée', 'Ticket en cours'],
         screenAlts: [
-          "Création d'un ticket de stationnement : choix de la zone sur la carte",
-          "Accueil de GarezVous avec l'accès au stationnement sans compte",
-          "Cartes d'abonnement et leurs statuts dans GarezVous",
+          "Accueil de GarezVous, avec l'accès au stationnement sans compte",
+          'Choix de la durée de stationnement sur un cadran',
+          'Ticket de stationnement en cours, avec le temps restant',
         ],
-        webAlt: "GarezVous Web : gestion des véhicules d'une carte d'abonnement",
+        webAlt: 'GarezVous Web : choix de la zone de stationnement sur la carte',
       },
       whatsapp: {
         title: 'Clone de WhatsApp',
@@ -192,8 +188,7 @@ export const fr: Dictionary = {
     dateLocale: 'fr-FR',
   },
   contact: {
-    label: 'Contact',
-    title: 'Écrivez-moi pour une idée, un projet ou une question',
+    title: 'Une idée, un projet, une question ?',
     intro:
       "Le plus simple : un mail avec le contexte (sujet, stack, objectif). Sinon, le formulaire fait très bien l'affaire.",
     cvLabel: 'CV (PDF)',

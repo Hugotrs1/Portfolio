@@ -26,10 +26,10 @@ export const en: Dictionary = {
     switchTitle: 'Version française',
   },
   hero: {
-    role: 'Work-study software developer, Normandy, France',
-    title: 'I own the front end of GarezVous, the parking app for local authorities',
+    role: 'Work-study software developer',
+    portraitAlt: 'Portrait of Hugo Troussel',
     introduction:
-      'I led its Flutter redesign at Agelid, on mobile and web, and added parking with and without an account. I care as much about polishing an interface as about understanding the business behind it.',
+      "I work on GarezVous, Agelid's parking app, on mobile and web with Flutter. I led its redesign and added parking with and without an account. I care as much about polishing an interface as about understanding the business behind it.",
     highlights: [
       { term: 'Currently', detail: 'Work-study at Agelid' },
       { term: 'Flagship project', detail: 'GarezVous, live on iOS, Android and web' },
@@ -41,27 +41,23 @@ export const en: Dictionary = {
     cta: 'See projects',
   },
   sections: {
-    profile: { label: 'Profile', title: 'From screen design to release' },
+    profile: { title: 'Profile' },
     projects: {
-      label: 'Projects',
-      title: 'GarezVous, then five school and personal projects',
+      title: 'Projects',
       intro:
         'One professional project in production, school projects, and tools I built for my own use',
     },
     skills: {
-      label: 'Skills',
-      title: 'Flutter first, with Java and SQL around it',
+      title: 'Skills',
       intro: 'The technologies I use at school, in projects and at work',
     },
     now: {
-      label: 'Right now',
-      title: 'AI, Flutter, Java and video games',
+      title: 'Right now',
       intro: "What I'm learning right now, and what keeps me busy away from code",
     },
     github: {
-      label: 'GitHub',
-      title: 'My latest public repositories',
-      intro: 'The list is read live from GitHub',
+      title: 'GitHub',
+      intro: 'My most recent public repositories, synced automatically',
     },
   },
   profile: {
@@ -131,13 +127,13 @@ export const en: Dictionary = {
           'Added parking without an account, using only the licence plate',
           'Redesigned both the look and the code of the app',
         ],
-        screenTitles: ['Create a ticket', 'Home', 'Subscriptions'],
+        screenTitles: ['Home without an account', 'Duration', 'Active ticket'],
         screenAlts: [
-          'Creating a parking ticket: choosing the zone on the map',
           'GarezVous home screen with access to parking without an account',
-          'Subscription cards and their statuses in GarezVous',
+          'Choosing the parking duration on a dial',
+          'Active parking ticket with the time remaining',
         ],
-        webAlt: "GarezVous Web: managing a subscription card's vehicles",
+        webAlt: 'GarezVous Web: choosing the parking zone on the map',
       },
       whatsapp: {
         title: 'WhatsApp clone',
@@ -195,8 +191,7 @@ export const en: Dictionary = {
     dateLocale: 'en-GB',
   },
   contact: {
-    label: 'Contact',
-    title: 'Write to me about an idea, a project or a question',
+    title: 'An idea, a project, a question?',
     intro:
       'The simplest way: an email with some context (topic, stack, goal). Otherwise, the form works just fine.',
     cvLabel: 'Resume (PDF, in French)',

@@ -26,7 +26,7 @@ export function HomePage({ dict }: { dict: Dictionary }) {
       <Header nav={dict.nav} />
 
       <main>
-        <Hero hero={dict.hero} screenAlts={dict.projects.items.garezvous.screenAlts} />
+        <Hero hero={dict.hero} />
 
         <Section id="profil" {...sections.profile}>
           <Profile profile={dict.profile} />

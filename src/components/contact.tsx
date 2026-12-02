@@ -16,12 +16,7 @@ export function Contact({ contact }: { contact: Dictionary['contact'] }) {
   return (
     <section id="contact" aria-labelledby="contact-title" className="bg-ink text-paper">
       <Container className="py-16 sm:py-24">
-        <p className="text-on-ink-soft flex items-start gap-3">
-          <span aria-hidden className="bay-mark text-paper" />
-          {contact.label}
-        </p>
-
-        <div className="mt-6 grid gap-12 lg:grid-cols-12 lg:gap-8">
+        <div className="grid gap-12 lg:grid-cols-12 lg:gap-8">
           <div className="lg:col-span-5">
             <h2
               id="contact-title"

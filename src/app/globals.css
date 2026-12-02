@@ -90,47 +90,6 @@ a:hover > .link-underline {
   text-decoration-color: currentColor;
 }
 
-/* Amorce de place : l'angle peint au sol qui ouvre une place de stationnement. */
-.bay-mark {
-  display: block;
-  flex: none;
-  width: 1.25rem;
-  height: 1.25rem;
-  border-top: 4px solid currentColor;
-  border-left: 4px solid currentColor;
-}
-
-/* Sol du parking vu d'en haut. Tout est proportionnel à la largeur d'une place (--bay). */
-.lot {
-  --paint: 6px;
-  position: absolute;
-  display: grid;
-  grid-template-columns: repeat(var(--cols), var(--bay));
-  transform: rotate(-9deg);
-  transform-origin: calc(var(--bay) * 2) 50%;
-}
-
-.lot-bay {
-  position: relative;
-  border-left: var(--paint) solid var(--paper);
-}
-
-/* Rangée d'en face, tête-bêche : seul le trait du milieu la sépare de la nôtre. */
-.lot-bay.back {
-  height: var(--bay);
-}
-
-.lot-bay.front {
-  height: calc(var(--bay) * 1.82);
-  padding: calc(var(--bay) * 0.12);
-  border-top: var(--paint) solid var(--paper);
-}
-
-/* Zone bleue */
-.lot-bay.blue {
-  background: var(--accent);
-}
-
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;

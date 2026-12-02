@@ -2,7 +2,7 @@ import type { NowId, ProjectId, SkillLevel } from '@/types';
 
 export type Locale = 'fr' | 'en';
 
-type SectionText = { label: string; title: string; intro?: string };
+type SectionText = { title: string; intro?: string };
 
 export type ProjectText = {
   title: string;
@@ -30,7 +30,7 @@ export type Dictionary = {
   };
   hero: {
     role: string;
-    title: string;
+    portraitAlt: string;
     introduction: string;
     highlights: { term: string; detail: string }[];
     cta: string;
@@ -71,7 +71,6 @@ export type Dictionary = {
     dateLocale: string;
   };
   contact: {
-    label: string;
     title: string;
     intro: string;
     cvLabel: string;

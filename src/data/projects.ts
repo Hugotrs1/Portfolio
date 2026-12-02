@@ -14,11 +14,11 @@ export const projects: Project[] = [
       },
     ],
     screens: [
-      '/images/garezvous/mobile-stationnement.jpg',
-      '/images/garezvous/mobile-accueil.jpg',
-      '/images/garezvous/mobile-abonnements.jpg',
+      '/images/garezvous/mobile-sans-compte.jpg',
+      '/images/garezvous/mobile-duree.jpg',
+      '/images/garezvous/mobile-ticket.jpg',
     ],
-    webScreen: '/images/garezvous/web-vehicules.jpg',
+    webScreen: '/images/garezvous/web-zone.jpg',
   },
   {
     id: 'whatsapp',
